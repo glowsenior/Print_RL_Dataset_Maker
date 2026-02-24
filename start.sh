@@ -1,0 +1,1 @@
+python3 run_problems.py --problems_file result.jsonl --output_file result_with_answers.jsonl
